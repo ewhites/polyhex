@@ -84,7 +84,8 @@ a:hover { text-decoration-thickness: 2px; }
 .topnav a { color: var(--fg); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
 .topnav a:hover, .topnav a[aria-current] { border-bottom-color: var(--honey); }
 .top-actions { display: flex; gap: 12px; }
-.top-actions .btn { padding: 10px 18px; font-size: 1rem; }
+.top-actions .btn { padding: 10px 18px; font-size: 1rem; background: var(--bg); color: var(--fg); border-color: var(--fg); }   /* both top buttons: white */
+.top-actions .btn:hover { background: var(--surface); filter: none; }
 @media (max-width: 899px) {
   .topbar .wrap { gap: 4px 12px; padding-block: 10px; }
   .top-actions { margin-left: auto; }
@@ -115,7 +116,8 @@ a:hover { text-decoration-thickness: 2px; }
 .spot strong { display: block; font-weight: 800; }
 .spot span { color: var(--muted); }
 @media (prefers-reduced-motion: no-preference) {
-  .spot[data-status="open"] polygon { animation: march 1.6s ease-out 0.3s both; }
+  /* Open spots: the dashes keep walking around the hexagon. 88 = 4 dash cycles (13 + 9), so the loop is seamless. */
+  .spot[data-status="open"] polygon { animation: march 4s linear infinite; }
   @keyframes march { from { stroke-dashoffset: 88; } to { stroke-dashoffset: 0; } }
 }
 
