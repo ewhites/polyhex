@@ -8,7 +8,8 @@ Plain HTML and CSS with no build step. Light theme only.
 - `apply.html`: "Apply for a pilot spot" form
 - `volunteer.html`: volunteer form
 - `404.html`: page-not-found page
-- `assets/style.css`: all styling. Colors are at the top and come from the logo
+- `assets/style.css`: all styling. Colors and spacing are at the top; colors come from the logo
+- `assets/fonts/inter-zero.woff2`: a plain (unslashed) zero, used in place of Atkinson's slashed zero. Inter, SIL Open Font License (`assets/fonts/Inter-OFL.txt`)
 - `assets/forms.js`: sends both forms to the `site-api` backend, which emails them to you
 - `assets/logo.svg`, `favicon.*`, `apple-touch-icon.png`: logo and icons
 

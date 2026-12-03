@@ -3,6 +3,12 @@
    Colors come from the logo (favicon.svg): honey #F2B33D and navy #1F2A44.
    Honey is too light for text on white (1.86:1), so it is used for fills, borders, and bands
    with navy text on top (7.67:1). Body text is navy (14.26:1). Links use dark honey (7.13:1). */
+/* Atkinson Hyperlegible's zero has a slash through it. This swaps in a plain zero
+   (from Inter, OFL license in assets/fonts/) for the digit 0 only. size-adjust matches its height. */
+@font-face {
+  font-family: "Plain Zero"; src: url("fonts/inter-zero.woff2") format("woff2");
+  font-weight: 400 800; unicode-range: U+0030; size-adjust: 92.6%; font-display: swap;
+}
 :root {
   color-scheme: light;
   --honey: #F2B33D;
@@ -26,7 +32,7 @@
   --card: #FFFFFF;
   --tint: #FDF6E7;                /* pale honey: highlighted sections */
 
-  --font: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font: "Plain Zero", "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, sans-serif;
   --col: 44rem;
   --text: 46rem;                   /* one reading width for every text column */
   /* Spacing scale (8px steps). Every gap on the page uses one of these. */
