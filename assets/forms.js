@@ -50,7 +50,7 @@
 
     loadTurnstile().then(function (ts) {
       widgetId = ts.render(widgetBox, {
-        sitekey: CONFIG.turnstileSiteKey, theme: "auto", size: "flexible",
+        sitekey: CONFIG.turnstileSiteKey, theme: "light", size: "flexible",
         // Fires when the spam check can't run, e.g. this web address isn't on the widget's hostname list yet.
         "error-callback": function () {
           say("The spam check isn't working right now. Please email " + EMAIL + " instead.", "error");

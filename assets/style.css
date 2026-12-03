@@ -24,35 +24,12 @@
   --ok: #1B6B3A;
   --bad: #B3261E;
   --card: #FFFFFF;
-  --dark-band: var(--navy);       /* the navy sections */
-  --foot: var(--navy-deep);
+  --tint: #FDF6E7;                /* pale honey: highlighted sections */
 
   --font: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, sans-serif;
   --col: 44rem;
   --wide: 72rem;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --bg: #141B2D;
-    --surface: #1B2438;
-    --fg: #E8ECF4;
-    --muted: #A9B3C7;
-    --line: #2E3A55;
-    --field-line: #6F7C99;
-    --link: var(--honey);
-    --btn-bg: var(--honey);
-    --btn-fg: var(--navy);
-    --focus: var(--honey);
-    --ok: #7FD69B;
-    --bad: #FF9C94;
-    --card: #1B2438;
-    --dark-band: #0C1120;          /* darker than the page so the band still reads as a band */
-    --foot: #0C1120;
-    --honey-soft: #3A3220;
-  }
-}
-
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -135,12 +112,8 @@ a:hover { text-decoration-thickness: 2px; }
 .section-head.center { align-items: center; text-align: center; }
 .section-head p { font-size: 1.3rem; }
 
-/* Navy band (the problem) */
-.dark { background: var(--dark-band); color: #E8ECF4; }
-.dark a { color: var(--honey); }
-.dark .btn { --btn-bg: var(--honey); --btn-fg: var(--navy); color: var(--btn-fg); }
-.dark .btn.outline { color: #FFFFFF; border-color: #FFFFFF; background: transparent; }
-.dark .btn.outline:hover { background: rgba(255,255,255,.08); }
+/* Highlighted sections (pale honey) */
+.dark { background: var(--tint); border-block: 1px solid #F3DFB5; }
 .prose { display: flex; flex-direction: column; gap: 20px; font-size: 1.25rem; }
 .prose ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 10px; }
 .problem { padding-bottom: 160px; }
@@ -206,12 +179,8 @@ a:hover { text-decoration-thickness: 2px; }
 .price-card p { color: var(--muted); }
 .price-card .amount { color: var(--fg); }
 .price-card.later { border-color: var(--navy); }
-.price-card.later header { background: var(--navy); color: #FFFFFF; }
+.price-card.later header { background: var(--surface); color: var(--navy); border-bottom: 3px solid var(--navy); }
 .price-card.later .tag span { background: var(--navy); color: #FFFFFF; }
-@media (prefers-color-scheme: dark) {
-  .price-card.later { border-color: var(--line); }
-  .price-card.later header, .price-card.later .tag span { background: #2E3A55; }
-}
 .price-note { max-width: 46rem; margin: 32px auto 0; color: var(--muted); text-align: center; }
 .price-cta { margin-top: 40px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; font-size: 1.35rem; }
 
@@ -240,17 +209,17 @@ a:hover { text-decoration-thickness: 2px; }
 .band a:not(.btn) { color: var(--navy); }
 
 /* ---------- Footer ---------- */
-.footer { background: var(--foot); color: #C9D1E0; padding-block: 90px 36px; font-size: 1.05rem; }
-.footer a { color: #FFFFFF; text-decoration: none; font-weight: 700; }
+.footer { background: var(--surface); color: var(--muted); padding-block: 90px 36px; font-size: 1.05rem; }
+.footer a { color: var(--navy); text-decoration: none; font-weight: 700; }
 .footer a:hover { text-decoration: underline; }
 .foot-grid { max-width: 54rem; margin: 0 auto; display: flex; flex-direction: column; gap: 36px; }
-.foot-grid h2 { font-size: 1.05rem; color: var(--honey); letter-spacing: 0; padding-bottom: 12px; border-bottom: 1px solid #3A4660; margin-bottom: 14px; }
+.foot-grid h2 { font-size: 1.05rem; color: var(--honey-ink); letter-spacing: 0; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 10px 22px; }
 .foot-mail { text-align: center; display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
-.foot-mail p { color: var(--honey); font-weight: 800; font-size: 1.15rem; }
+.foot-mail p { color: var(--honey-ink); font-weight: 800; font-size: 1.15rem; }
 .foot-mail a { font-size: clamp(1.4rem, 5vw, 2.6rem); font-weight: 800; overflow-wrap: anywhere; }
-.foot-base { max-width: var(--wide); margin: 64px auto 0; padding-top: 24px; border-top: 1px solid #3A4660; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; font-size: 0.95rem; }
-.foot-base .brand { color: #FFFFFF; font-size: 1.1rem; }
+.foot-base { max-width: var(--wide); margin: 64px auto 0; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; font-size: 0.95rem; }
+.foot-base .brand { color: var(--navy); font-size: 1.1rem; }
 .foot-base .brand img { width: 28px; height: 28px; }
 
 /* ---------- Form pages ---------- */
