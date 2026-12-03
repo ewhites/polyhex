@@ -15,6 +15,7 @@
   --fg: var(--navy);
   --muted: #4A5470;          /* 7.6:1 on white */
   --line: #D5DBE6;
+  --field-line: #7D879C;   /* form borders, 3:1+ on white */
   --link: var(--honey-ink);
   --btn-bg: var(--navy);
   --btn-fg: #FFFFFF;
@@ -34,6 +35,7 @@
     --fg: #E8ECF4;
     --muted: #A9B3C7;
     --line: #2E3A55;
+    --field-line: #6F7C99;
     --link: var(--honey);     /* 9.22:1 on #141B2D */
     --btn-bg: var(--honey);
     --btn-fg: var(--navy);
@@ -196,7 +198,7 @@ a:hover { text-decoration-thickness: 2px; }
 .field label, fieldset.field legend { font-weight: 700; font-size: 1rem; }
 .field input:not([type="checkbox"]):not([type="file"]), .field textarea, .field select {
   font: inherit; font-size: 1rem; color: var(--fg); background: var(--bg);
-  border: 2px solid var(--line); border-radius: 6px; padding: 10px 12px; width: 100%;
+  border: 2px solid var(--field-line); border-radius: 6px; padding: 10px 12px; width: 100%;
 }
 .field input:focus-visible, .field textarea:focus-visible, .field select:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
 .field textarea { resize: vertical; min-height: 120px; line-height: 1.5; }
@@ -206,7 +208,7 @@ a:hover { text-decoration-thickness: 2px; }
 .field input[type="file"] { font: inherit; font-size: 1rem; color: var(--muted); max-width: 100%; }
 .field input[type="file"]::file-selector-button {
   font: inherit; font-weight: 700; color: var(--fg); background: var(--bg);
-  border: 2px solid var(--line); border-radius: 6px; padding: 8px 14px; margin-right: 12px; cursor: pointer;
+  border: 2px solid var(--field-line); border-radius: 6px; padding: 8px 14px; margin-right: 12px; cursor: pointer;
 }
 .req { color: var(--bad); }
 fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
@@ -214,7 +216,7 @@ fieldset.field legend { padding: 0; margin-bottom: 8px; width: 100%; }
 .checks { display: flex; flex-wrap: wrap; gap: 10px; }
 .checks label {
   display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px;
-  border: 2px solid var(--line); border-radius: 6px; font-weight: 400; cursor: pointer;
+  border: 2px solid var(--field-line); border-radius: 6px; font-weight: 400; cursor: pointer;
 }
 .checks input { width: 18px; height: 18px; margin: 0; accent-color: var(--navy); }
 .checks label:has(input:checked) { border-color: var(--honey); font-weight: 700; }

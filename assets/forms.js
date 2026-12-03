@@ -49,7 +49,13 @@
     }
 
     loadTurnstile().then(function (ts) {
-      widgetId = ts.render(widgetBox, { sitekey: CONFIG.turnstileSiteKey, theme: "auto", size: "flexible" });
+      widgetId = ts.render(widgetBox, {
+        sitekey: CONFIG.turnstileSiteKey, theme: "auto", size: "flexible",
+        // Fires when the spam check can't run, e.g. this web address isn't on the widget's hostname list yet.
+        "error-callback": function () {
+          say("The spam check isn't working right now. Please email " + EMAIL + " instead.", "error");
+        }
+      });
     }).catch(function () {
       say("The spam check couldn't load. If you use an ad blocker, try allowing challenges.cloudflare.com, or email " + EMAIL + ".", "error");
     });
@@ -59,7 +65,7 @@
       var body = getBody();
       if (typeof body === "string") { say(body, "error"); return; }
       var token = widgetId !== null && window.turnstile ? window.turnstile.getResponse(widgetId) : "";
-      if (!token) { say("Please wait for the spam check to finish, then try again.", "error"); return; }
+      if (!token) { say("Please wait for the spam check to finish, then try again. If it doesn't finish, email " + EMAIL + ".", "error"); return; }
       body.token = token;
       body.website = form.elements.website ? form.elements.website.value : ""; // honeypot
 
