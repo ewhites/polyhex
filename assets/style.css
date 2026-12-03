@@ -39,7 +39,7 @@
   --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px;
   --section: var(--s6);            /* vertical padding of every section */
   --head-gap: var(--s4);           /* section heading -> its content */
-  --overlap: 96px;                 /* how far the letter card overlaps the section above */
+  --overlap: 120px;                /* how far the tan background runs behind the top of the letter card */
   --wide: 72rem;
 }
 * { box-sizing: border-box; }
@@ -132,12 +132,15 @@ a:hover { text-decoration-thickness: 2px; }
 .prose { display: flex; flex-direction: column; gap: var(--s3); font-size: 1.25rem; }
 .prose h2 { margin-bottom: calc(var(--head-gap) - var(--s3)); }   /* same heading gap as other sections */
 .prose ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--s1); }
-.problem { padding-bottom: calc(var(--section) + var(--overlap)); }
+.problem { border-bottom: 0; }
 
 /* Letter from Ethan: a slightly tilted card that overlaps the navy band */
-.letter-zone { background: var(--bg); }
+/* The tan from the section above continues behind the top of the card, so the card straddles the edge.
+   Done with a background (not a negative margin) so the gaps above and below the card stay exact. */
+.letter-zone { background: linear-gradient(to bottom, var(--tint) var(--overlap), var(--bg) var(--overlap)); }
+@media (min-width: 720px) { :root { --overlap: 200px; } }
 .letter {
-  position: relative; margin: calc(-1 * var(--overlap)) auto 0; max-width: var(--text); background: var(--card); color: var(--fg);
+  position: relative; margin: 0 auto; max-width: var(--text); background: var(--card); color: var(--fg);
   border-radius: 10px; padding: var(--s4) var(--s3); box-shadow: 0 2px 0 var(--line), 0 18px 40px rgba(20,27,45,.18);
   display: flex; flex-direction: column; gap: var(--s2); font-size: 1.12rem;
 }
