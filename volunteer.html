@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer · Polyhex</title>
+<meta name="description" content="Volunteer with Polyhex and help small nonprofits get more out of AI. You don't need to be an engineer.">
+<meta name="theme-color" content="#1F2A44">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">Polyhex</a>
+    <nav class="topnav" aria-label="Main">
+      <a href="index.html#build">What I build</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#cost">Cost</a>
+      <a href="index.html#faq">Questions</a>
+      <a href="volunteer.html" aria-current="page">Volunteer</a>
+    </nav>
+    <a class="btn" href="apply.html">Apply</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head measure">
+      <a class="back" href="index.html">Back to Polyhex</a>
+      <h1>Volunteer with Polyhex</h1>
+      <p class="lede">Help small nonprofits get more out of AI. You don't need to be an engineer. Projects also need people who can interview staff, organize data, write instructions, and teach.</p>
+      <p class="form-hint">Fields marked <span class="req">*</span> are required.</p>
+    </div>
+    <section class="form-wrap" aria-label="Volunteer with Polyhex form">
+    <form class="form" data-apply="volunteer" novalidate>
+      <div class="field">
+        <label for="name">Your name <span class="req">*</span></label>
+        <input id="name" name="name" type="text" maxlength="80" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email <span class="req">*</span></label>
+        <input id="email" name="email" type="email" maxlength="200" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="location">Where are you based?</label>
+        <input id="location" name="location" type="text" maxlength="200" placeholder="City or time zone">
+      </div>
+      <fieldset class="field" data-required>
+        <legend>What can you help with? <span class="req">*</span></legend>
+        <div class="checks">
+          <label><input type="checkbox" name="skills" value="Software"> Software</label>
+          <label><input type="checkbox" name="skills" value="Data"> Data</label>
+          <label><input type="checkbox" name="skills" value="Design"> Design</label>
+          <label><input type="checkbox" name="skills" value="Project management"> Project management</label>
+          <label><input type="checkbox" name="skills" value="Nonprofit operations"> Nonprofit operations</label>
+          <label><input type="checkbox" name="skills" value="Writing and training"> Writing and training</label>
+          <label><input type="checkbox" name="skills" value="Other"> Other</label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="hours">How much time could you give?</label>
+        <select id="hours" name="hours">
+          <option value="">Choose one</option>
+          <option>A few hours a month</option>
+          <option>About 5 hours a month</option>
+          <option>About 10 hours a month</option>
+          <option>More than 10 hours a month</option>
+          <option>One project, then I'll see</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ai">What have you done with AI tools so far?</label>
+        <textarea id="ai" name="ai_experience" rows="3" maxlength="3000" placeholder="Anything counts, from using chat assistants at work to building your own apps."></textarea>
+      </div>
+      <div class="field">
+        <label for="why">Why do you want to do this? <span class="req">*</span></label>
+        <textarea id="why" name="why" rows="4" maxlength="3000" required></textarea>
+      </div>
+      <div class="field">
+        <label for="resume">Attach your resume</label>
+        <input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+        <span class="hint">Optional. PDF or Word, up to 2 MB.</span>
+      </div>
+      <div class="field">
+        <label for="links">Links</label>
+        <input id="links" name="links" type="text" maxlength="500" placeholder="LinkedIn, GitHub, portfolio">
+      </div>
+      <div class="field">
+        <label for="other">Anything else?</label>
+        <textarea id="other" name="other" rows="3" maxlength="3000"></textarea>
+      </div>
+
+      <!-- Honeypot: hidden from people. Bots that fill it in are ignored. -->
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <div class="turnstile-box"></div>
+      <div class="btn-row"><button class="btn primary" type="submit">Send application</button></div>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+      <p class="form-hint" data-apply-fallback hidden>The form isn't working right now. Email me at <a href="mailto:ethanwhiiite@gmail.com">ethanwhiiite@gmail.com</a> and tell me a bit about yourself.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="26" height="26">Polyhex</a>
+    <span>Run by <a href="https://ethan.guru">Ethan White</a></span>
+    <a href="mailto:ethanwhiiite@gmail.com">ethanwhiiite@gmail.com</a>
+    <span>© 2026</span>
+  </div>
+</footer>
+<script src="assets/forms.js" defer></script>
+</body>
+</html>

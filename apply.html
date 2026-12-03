@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply for a pilot spot · Polyhex</title>
+<meta name="description" content="Apply for one of 3 free Polyhex pilot spots. Tell me about your nonprofit and the work that takes too much time.">
+<meta name="theme-color" content="#1F2A44">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">Polyhex</a>
+    <nav class="topnav" aria-label="Main">
+      <a href="index.html#build">What I build</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#cost">Cost</a>
+      <a href="index.html#faq">Questions</a>
+      <a href="volunteer.html">Volunteer</a>
+    </nav>
+    <a class="btn" href="apply.html" aria-current="page">Apply</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head measure">
+      <a class="back" href="index.html">Back to Polyhex</a>
+      <h1>Apply for a pilot spot</h1>
+      <p class="lede">Tell me about your organization and what slows your team down. Answer what you can. Short answers are fine, and we'll go into detail on a call.</p>
+      <p class="form-hint">Fields marked <span class="req">*</span> are required.</p>
+    </div>
+    <section class="form-wrap" aria-label="Apply for a pilot spot form">
+    <form class="form" data-apply="project" novalidate>
+      <h2>About you</h2>
+      <div class="field">
+        <label for="name">Your name <span class="req">*</span></label>
+        <input id="name" name="name" type="text" maxlength="80" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email <span class="req">*</span></label>
+        <input id="email" name="email" type="email" maxlength="200" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="role">Your role <span class="req">*</span></label>
+        <input id="role" name="role" type="text" maxlength="200" placeholder="e.g. Executive director, program manager, volunteer" required>
+      </div>
+
+      <h2 class="form-group-title">Your organization</h2>
+      <div class="field">
+        <label for="org">Organization name <span class="req">*</span></label>
+        <input id="org" name="org" type="text" maxlength="200" autocomplete="organization" required>
+      </div>
+      <div class="field">
+        <label for="website">Organization website</label>
+        <input id="website" name="site" type="url" maxlength="300" placeholder="https://">
+      </div>
+      <div class="field">
+        <label for="nonprofit">Are you a registered nonprofit?</label>
+        <select id="nonprofit" name="nonprofit">
+          <option value="">Choose one</option>
+          <option>Yes, 501(c)(3)</option>
+          <option>Yes, another type</option>
+          <option>Application in progress</option>
+          <option>No, we're a community group</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="mission">What does your organization do?</label>
+        <textarea id="mission" name="mission" rows="3" maxlength="2000" placeholder="One or two sentences is plenty."></textarea>
+      </div>
+      <div class="field">
+        <label for="size">How many staff and volunteers do you have?</label>
+        <input id="size" name="size" type="text" maxlength="200" placeholder="e.g. 3 staff, about 40 volunteers">
+      </div>
+
+      <h2 class="form-group-title">The problem</h2>
+      <div class="field">
+        <label for="problem">What task takes too much of your time? <span class="req">*</span></label>
+        <textarea id="problem" name="problem" rows="5" maxlength="4000" required></textarea>
+      </div>
+      <div class="field">
+        <label for="current">How do you handle it today, and with what tools?</label>
+        <textarea id="current" name="current" rows="4" maxlength="4000" placeholder="e.g. Google Sheets, email, a donor database, paper forms"></textarea>
+      </div>
+      <div class="field">
+        <label for="success">If this went well, what would be different?</label>
+        <textarea id="success" name="success" rows="3" maxlength="3000"></textarea>
+      </div>
+      <div class="field">
+        <label for="users">Who would use the tool?</label>
+        <input id="users" name="users" type="text" maxlength="300" placeholder="e.g. Our staff, our volunteers, the people we serve">
+      </div>
+      <div class="field">
+        <label for="sensitive">Does the work involve sensitive information?</label>
+        <select id="sensitive" name="sensitive">
+          <option value="">Choose one</option>
+          <option>No</option>
+          <option>Some personal details (names, emails, addresses)</option>
+          <option>Yes: health, financial, legal, or information about minors</option>
+          <option>Not sure</option>
+        </select>
+      </div>
+
+      <h2 class="form-group-title">Logistics</h2>
+      <div class="field">
+        <label for="timeline">Is there a deadline?</label>
+        <input id="timeline" name="timeline" type="text" maxlength="300" placeholder="e.g. Before our spring grant cycle, or no rush">
+      </div>
+      <div class="field">
+        <label for="tech">How comfortable is your team with technology?</label>
+        <select id="tech" name="tech">
+          <option value="">Choose one</option>
+          <option>We avoid it when we can</option>
+          <option>We get by with the basics</option>
+          <option>Comfortable, but no one is technical</option>
+          <option>Someone on the team can code</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="other">Anything else I should know?</label>
+        <textarea id="other" name="other" rows="3" maxlength="3000"></textarea>
+      </div>
+
+      <!-- Honeypot: hidden from people. Bots that fill it in are ignored. -->
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <div class="turnstile-box"></div>
+      <div class="btn-row"><button class="btn primary" type="submit">Send request</button></div>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+      <p class="form-hint" data-apply-fallback hidden>The form isn't working right now. Email me at <a href="mailto:ethanwhiiite@gmail.com">ethanwhiiite@gmail.com</a> with a few lines about your organization and what you need help with.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="26" height="26">Polyhex</a>
+    <span>Run by <a href="https://ethan.guru">Ethan White</a></span>
+    <a href="mailto:ethanwhiiite@gmail.com">ethanwhiiite@gmail.com</a>
+    <span>© 2026</span>
+  </div>
+</footer>
+<script src="assets/forms.js" defer></script>
+</body>
+</html>
