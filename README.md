@@ -1,7 +1,7 @@
 # Polyhex
 
 Website for Polyhex: free AI tools for small nonprofits, during a 3-spot pilot program.
-Plain HTML and CSS with no build step.
+Plain HTML and CSS with no build step. Light theme only.
 
 ## Files
 - `index.html`: the home page (pilot spots, what I build, how it works, cost, questions, volunteer)
