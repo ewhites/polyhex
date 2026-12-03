@@ -23,35 +23,27 @@
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">Polyhex</a>
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="38" height="38">Polyhex</a>
     <nav class="topnav" aria-label="Main">
-      <a href="#build">What I build</a>
-      <a href="#how">How it works</a>
-      <a href="#cost">Cost</a>
-      <a href="#faq">Questions</a>
-      <a href="volunteer.html">Volunteer</a>
+      <a href="index.html#build">What I build</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#cost">Cost</a>
+      <a href="index.html#faq">Questions</a>
+      <a class="only-small" href="volunteer.html">Volunteer</a>
     </nav>
-    <a class="btn" href="apply.html">Apply</a>
+    <div class="top-actions">
+      <a class="btn outline" href="volunteer.html">Volunteer</a>
+      <a class="btn" href="apply.html">Apply</a>
+    </div>
   </div>
 </header>
 
 <main id="main">
   <section class="hero">
     <div class="wrap">
-      <div class="hero-text">
-        <h1>Free AI tools for small nonprofits</h1>
-        <p class="lede">I'm building AI tools for 3 nonprofits for free, as a pilot. You tell me what eats up your team's week, and I build something that takes it off your plate. You keep it.</p>
-        <div class="btn-row">
-          <a class="btn" href="apply.html">Apply for a pilot spot</a>
-          <a class="btn quiet" href="#how">See how it works</a>
-        </div>
-      </div>
-
       <!-- PILOT SPOTS. To update: change data-status on a spot ("open", "taken", or "finished"),
-           change its two lines of text, and update the sentence below the list. -->
-      <div class="spots">
-        <h2 id="spots-title">Pilot spots</h2>
-        <ul class="spot-list" aria-labelledby="spots-title">
+           change its text, and update the callout sentence below. -->
+      <ul class="spot-list" aria-label="Pilot spots">
           <li class="spot" data-status="open">
             <svg viewBox="0 0 100 115" aria-hidden="true"><polygon points="50,4 96,30.5 96,84.5 50,111 4,84.5 4,30.5"/></svg>
             <p><strong>Spot 1</strong><span>Open</span></p>
@@ -64,116 +56,179 @@
             <svg viewBox="0 0 100 115" aria-hidden="true"><polygon points="50,4 96,30.5 96,84.5 50,111 4,84.5 4,30.5"/></svg>
             <p><strong>Spot 3</strong><span>Open</span></p>
           </li>
+      </ul>
+      <h1>Free AI tools for small nonprofits.</h1>
+      <p class="lede">I build AI tools that take the repetitive work off your team's plate. Then I hand them over, and they're yours to keep.</p>
+      <div class="btn-row"><a class="btn big" href="apply.html">Apply for a pilot spot</a></div>
+      <p class="callout"><strong>3 free pilot spots. All 3 are open.</strong> Pilot projects cost nothing.</p>
+    </div>
+  </section>
+
+  <section class="section dark problem" aria-labelledby="problem-title">
+    <div class="wrap narrow">
+      <div class="prose">
+        <h2 id="problem-title">How much of your week goes to busywork?</h2>
+        <p>Small organizations do a lot of work with very few people. And a lot of that work is the same every week:</p>
+        <ul>
+          <li>Answering the same questions from clients, donors, and volunteers.</li>
+          <li>Filling out the same reports and grant applications.</li>
+          <li>Copying data from one spreadsheet to another.</li>
         </ul>
-        <p class="spots-note">3 of 3 spots open. Finished projects will be written up here.</p>
+        <p>Every hour spent on that is an hour not spent on your mission.</p>
       </div>
     </div>
   </section>
 
-  <section class="section tint" id="build" aria-labelledby="build-title">
+  <section class="letter-zone" aria-labelledby="letter-title">
     <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="build-title">What I can build</h2>
-        <p>If a task is repetitive and mostly text or data, AI can probably help with it. Some examples:</p>
+      <article class="letter">
+        <h2 id="letter-title">AI can take some of that off your plate.</h2>
+        <p>Hey, I'm Ethan. I studied physics and math, I'm a Claude Corps Fellow at Year Up United in Boston, and I'm working on an M.S. in Computer Science at Georgia Tech.</p>
+        <p>Polyhex is how I spend my free time. I build AI tools for nonprofits, and right now I'm doing it for free. I'm running a pilot with 3 nonprofits to show what this kind of help can do.</p>
+        <p>No jargon and no overpromising. If AI won't help with your problem, I'll tell you on our first call.</p>
+        <p>Take a look around. If it sounds useful, apply for a spot.</p>
+        <div class="sign">
+          <img src="assets/logo.svg" alt="" width="64" height="64">
+          <p><strong>Ethan White</strong>Founder, Polyhex<br><a href="mailto:ethanwhiiite@gmail.com">ethanwhiiite@gmail.com</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="build" aria-labelledby="build-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <h2 id="build-title">Here's what I can build.</h2>
+        <p>If a task is repetitive and mostly text or data, it's worth asking about.</p>
       </div>
-      <ul class="build-list">
-        <li><h3>Answer common questions</h3><p>An assistant on your website or inbox that answers clients, donors, or volunteers using your own documents.</p></li>
-        <li><h3>Draft grants and reports</h3><p>A helper that pulls from your past applications and program data to write first drafts you can edit.</p></li>
-        <li><h3>Clean up your data</h3><p>Merge messy spreadsheets, remove duplicates, and get a simple dashboard of the numbers you report on.</p></li>
-        <li><h3>Coordinate volunteers</h3><p>Automate sign-ups, reminders, and the back-and-forth emails that go with them.</p></li>
-        <li><h3>Search your own files</h3><p>Ask a question in plain English and find the answer in years of policies, notes, and shared drives.</p></li>
-        <li><h3>Something else</h3><p>Not sure it fits? Describe the task in the application and I'll tell you honestly.</p></li>
+      <ul class="checks-list">
+        <li><p><strong>Answer common questions.</strong><span>An assistant on your website or inbox that answers clients, donors, or volunteers using your own documents.</span></p></li>
+        <li><p><strong>Draft grants and reports.</strong><span>A helper that pulls from your past applications and program data to write first drafts you can edit.</span></p></li>
+        <li><p><strong>Clean up your data.</strong><span>Merge messy spreadsheets, remove duplicates, and get a simple dashboard of the numbers you report on.</span></p></li>
+        <li><p><strong>Coordinate volunteers.</strong><span>Automate sign-ups, reminders, and the back-and-forth emails that go with them.</span></p></li>
+        <li><p><strong>Search your own files.</strong><span>Ask a question in plain English and find the answer in years of policies, notes, and shared drives.</span></p></li>
+      </ul>
+
+      <div class="section-head center then">
+        <h2>Then I hand it over.</h2>
+        <p>So you're never stuck depending on me:</p>
+      </div>
+      <ul class="checks-list">
+        <li><p><strong>It lives in your accounts.</strong><span>You own the tool. Nothing depends on mine.</span></p></li>
+        <li><p><strong>Written instructions.</strong><span>How to run it and how to change it.</span></p></li>
+        <li><p><strong>An hour of training for your staff.</strong></p></li>
+        <li><p><strong>I stay reachable for questions afterward.</strong></p></li>
+        <li><p><strong>Your data stays private.</strong><span>I only use what the project needs, I don't share it, and I delete my copies when we're done.</span></p></li>
       </ul>
     </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
+  <section class="section" id="how" aria-labelledby="how-title" style="background: var(--surface)">
     <div class="wrap">
-      <div class="section-head measure">
+      <div class="section-head center">
         <h2 id="how-title">How the pilot works</h2>
-        <p>Most projects take a few weeks. Your team spends a few hours on it in total.</p>
+        <p>Most projects take a few weeks.</p>
       </div>
-      <ol class="steps">
-        <li><h3>You apply</h3><p>Fill out a short form about your organization and the task that takes too much time.</p></li>
-        <li><h3>We talk</h3><p>A 30-minute call to check whether AI really helps here, and what a first version should do.</p></li>
-        <li><h3>I build it</h3><p>I check in every week or two as it takes shape, so it fits how your team works.</p></li>
-        <li><h3>You take it over</h3><p>You get the tool, written instructions, and an hour of training for your staff.</p></li>
+      <ol class="step-cards">
+        <li><span class="num">Step 1</span><h3>Apply</h3><p>Fill out a short form about your organization and the task that takes too much time.</p></li>
+        <li><span class="num">Step 2</span><h3>Talk</h3><p>A 30-minute call to check whether AI really helps here, and what a first version should do.</p></li>
+        <li><span class="num">Step 3</span><h3>Build</h3><p>I build it and check in every week or two, so it fits how your team works.</p></li>
+        <li><span class="num">Step 4</span><h3>Hand off</h3><p>You get the tool, written instructions, and an hour of training for your staff.</p></li>
       </ol>
+      <p class="after-steps">Your team spends a few hours on it in total. I do the rest.</p>
     </div>
   </section>
 
-  <section class="section tint" id="cost" aria-labelledby="cost-title">
+  <section class="section" id="cost" aria-labelledby="cost-title">
     <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="cost-title">What it costs</h2>
+      <div class="section-head center">
+        <h2 id="cost-title">What it costs.</h2>
       </div>
-      <div class="cost">
-        <div class="now">
-          <h3>Pilot projects</h3>
-          <p class="price">Free</p>
-          <p>No charge for my time. In return, I ask to write up what we built and what changed, so other nonprofits can learn from it.</p>
-        </div>
-        <div>
-          <h3>After the pilot</h3>
-          <p class="price">Paid</p>
-          <p>Once the pilot ends, new projects will be paid. Pricing isn't set yet.</p>
-        </div>
+      <div class="price-cards">
+        <article class="price-card">
+          <header><h3>Pilot project</h3></header>
+          <div class="body">
+            <p class="amount">$0</p>
+            <p class="tag"><span>3 spots</span></p>
+            <p>No charge for my time. In return, I ask to write up what we built and what changed, so other nonprofits can learn from it.</p>
+          </div>
+        </article>
+        <article class="price-card later">
+          <header><h3>After the pilot</h3></header>
+          <div class="body">
+            <p class="amount">Paid</p>
+            <p class="tag"><span>Pricing not set yet</span></p>
+            <p>Once the pilot ends, new projects will be paid.</p>
+          </div>
+        </article>
       </div>
-      <p class="cost-note">Some tools need a paid service to run, like an AI service that charges per use. If yours does, I'll tell you the cost before we start and look for free or nonprofit-discounted options first.</p>
+      <p class="price-note">Some tools need a paid service to run, like an AI service that charges per use. If yours does, I'll tell you the cost before we start and look for free or nonprofit-discounted options first.</p>
+      <div class="price-cta">
+        <p>Have a task in mind? Or a few questions first? Either way, reach out.</p>
+        <div class="btn-row center"><a class="btn" href="apply.html">Apply for a pilot spot</a><a class="btn outline" href="mailto:ethanwhiiite@gmail.com">Email me</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="volunteer" aria-labelledby="vol-title">
+    <div class="wrap narrow">
+      <div class="prose">
+        <h2 id="vol-title">Want to help instead?</h2>
+        <p>I'm looking for volunteers. You don't need to be an engineer. Projects also need people who can interview staff, organize data, write instructions, and teach.</p>
+        <div class="btn-row"><a class="btn" href="volunteer.html">Volunteer with Polyhex</a></div>
+      </div>
     </div>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
-      <div class="section-head measure">
-        <h2 id="faq-title">Questions</h2>
+      <div class="section-head center">
+        <h2 id="faq-title">Questions, answered.</h2>
       </div>
       <div class="faq">
-        <details>
-          <summary>Who can apply?</summary>
-          <p>Nonprofits and community groups, especially small ones without technical staff. You don't need to be a registered 501(c)(3).</p>
-        </details>
-        <details>
-          <summary>Why is the pilot free?</summary>
-          <p>I want to prove this works before I charge for it. The pilot gives you a free tool and gives me real results to show.</p>
-        </details>
-        <details>
-          <summary>What happens to our data?</summary>
-          <p>I only use the data the project needs, I don't share it, and I delete my copies when the project ends. If you work with sensitive information about clients, say so in your application and we'll plan around it from the start.</p>
-        </details>
-        <details>
-          <summary>How much of our time will it take?</summary>
-          <p>A 30-minute kickoff call, a short check-in every week or two, and an hour of training at the end. I do the rest.</p>
-        </details>
-        <details>
-          <summary>Who owns what you build?</summary>
-          <p>You do. I set it up in your accounts, so nothing depends on mine. You also get instructions for running and changing it.</p>
-        </details>
-        <details>
-          <summary>What happens when you're done?</summary>
-          <p>Your staff keep using the tool without me. I stay reachable for questions afterward.</p>
-        </details>
+        <details><summary>Who can apply?</summary><p>Nonprofits and community groups, especially small ones without technical staff. You don't need to be a registered 501(c)(3).</p></details>
+        <details><summary>Why is the pilot free?</summary><p>I want to prove this works before I charge for it. The pilot gives you a free tool and gives me real results to show.</p></details>
+        <details><summary>What happens to our data?</summary><p>I only use the data the project needs, I don't share it, and I delete my copies when the project ends. If you work with sensitive information about clients, say so in your application and we'll plan around it from the start.</p></details>
+        <details><summary>How much of our time will it take?</summary><p>A 30-minute kickoff call, a short check-in every week or two, and an hour of training at the end. I do the rest.</p></details>
+        <details><summary>Who owns what you build?</summary><p>You do. I set it up in your accounts, so nothing depends on mine. You also get instructions for running and changing it.</p></details>
+        <details><summary>What happens when you're done?</summary><p>Your staff keep using the tool without me. I stay reachable for questions afterward.</p></details>
       </div>
     </div>
   </section>
 
-  <section class="section tint" id="volunteer" aria-labelledby="vol-title">
-    <div class="wrap band">
-      <div>
-        <h2 id="vol-title">Want to help instead?</h2>
-        <p>I'm looking for volunteers. You don't need to be an engineer. Projects also need people who can interview staff, organize data, write instructions, and teach.</p>
-      </div>
-      <a class="btn" href="volunteer.html">Volunteer with Polyhex</a>
+  <section class="band" aria-labelledby="band-title">
+    <div class="wrap">
+      <h2 id="band-title">Get your hours back.</h2>
+      <p>Tell me what eats up your team's week. If AI can help, I'll build it for free during the pilot.</p>
+      <div class="btn-row center"><a class="btn big" href="apply.html">Apply for a pilot spot</a></div>
     </div>
   </section>
 </main>
 
 <footer class="footer">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="26" height="26">Polyhex</a>
-    <span>Run by <a href="https://ethan.guru">Ethan White</a></span>
-    <a href="mailto:ethanwhiiite@gmail.com">ethanwhiiite@gmail.com</a>
-    <span>© 2026</span>
+    <div class="foot-grid">
+      <nav aria-label="Site map">
+        <h2>Site map</h2>
+        <div class="foot-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#build">What I build</a>
+          <a href="index.html#how">How it works</a>
+          <a href="index.html#cost">Cost</a>
+          <a href="index.html#faq">Questions</a>
+          <a href="apply.html">Apply</a>
+          <a href="volunteer.html">Volunteer</a>
+        </div>
+      </nav>
+      <div class="foot-mail">
+        <p>Rather just email?</p>
+        <a href="mailto:ethanwhiiite@gmail.com">ethanwhiiite@gmail.com</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <a class="brand" href="index.html"><img src="assets/logo-light.svg" alt="" width="28" height="28">Polyhex</a>
+      <span>Run by <a href="https://ethan.guru">Ethan White</a> · © 2026</span>
+    </div>
   </div>
 </footer>
 </body>
